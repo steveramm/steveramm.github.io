@@ -43,7 +43,7 @@ Editorial Board Member, Molecular Human Reproduction (2015-2018)
 
 <div class="page-content"> <p>Professeur des universités, Université de Rennes, France
 <br><br>
-<div class="page-content"> <p>Chaire de Recherche Rennes Métropole and Chaire de Professeur Junior, Université de Rennes, France (2022-2026)
+Chaire de Recherche Rennes Métropole and Chaire de Professeur Junior, Université de Rennes, France (2022-2026)
 <br><br>
 Wissenschaftlicher Mitarbeiter (PI) in the Department of Evolutionary Biology, Bielefeld University, Germany (2012-2022)
 <br><br>
